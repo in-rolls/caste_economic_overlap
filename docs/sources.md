@@ -16,8 +16,17 @@ Inspected 10 September 2026. Local paths assume this repo is next to `land` and
 
 The pilot reads the three original converted visit-1 CSV blocks and records their
 SHA-256 hashes in `output/provenance.json`. The local DDI at
-`../land/data/nss77_sch331/raw/ddi.xml` identifies files F28, F33 and F35 and states
-final weight = MLT/100. No extra division by NSC is applied to these converted data.
+`../land/data/nss77_sch331/raw/ddi.xml` identifies these visit-1 files.
+
+| Level | Block | Contents | Local DDI ID | Rows |
+|---|---|---|---|---:|
+| 01 | 1 | Household identification | F28 | 58,040 |
+| 03 | 4 | Household characteristics | F33 | 58,040 |
+| 04 | 5 | Land, July–December 2018 | F34 | 169,043 |
+
+File IDs can differ across catalog versions. Match on visit, level and block.
+The land file has multiple rows per household. In this DDI, F35 is visit 2.
+The final weight is MLT/100. No extra division by NSC is applied to these converted data.
 
 Official source: [MoSPI survey catalog](https://microdata.gov.in/NADA/index.php/catalog/157).
 The [field instructions](https://www.mospi.gov.in/sites/default/files/NSS7733/77th_V_I_Final.pdf)
