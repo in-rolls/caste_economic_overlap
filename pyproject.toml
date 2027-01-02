@@ -2,7 +2,7 @@
 name = "caste-in-common"
 version = "0.1.0"
 description = "Overlap and gaps in economic distributions across caste groups"
-requires-python = ">=3.11"
+requires-python = ">=3.14"
 dependencies = ["numpy>=1.26", "pandas>=2.2", "matplotlib>=3.8", "pyarrow>=18"]
 
 [project.optional-dependencies]
@@ -24,7 +24,7 @@ profile = "black"
 
 [tool.black]
 line-length = 88
-target-version = ["py311"]
+target-version = ["py314"]
 
 [tool.codespell]
 builtin = "clear,rare,en-GB_to_en-US"
