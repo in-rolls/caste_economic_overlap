@@ -33,7 +33,7 @@ make pilot NSS_DIR=../land/data/nss77_sch331/csv
 make ihds
 ```
 
-Python 3.11 or later. `make ci-docker` runs formatting checks, lint and tests in a
+Python 3.14 or later. `make ci-docker` runs formatting checks, lint and tests in a
 standard Python image. No API key is needed for this pilot. The original NSS
 microdata require authorized access; they are not included in this repository.
 See the source inventory for their official catalog and local provenance.

@@ -21,4 +21,4 @@ fmt:
 	$(PY) -m isort src tests
 ci: lint test
 ci-docker:
-	docker run --rm -v "$(CURDIR):/workspace" -w /workspace python:3.13-slim sh -c "pip install -e '.[dev]' && python -m black --check src tests && python -m isort --check-only src tests && python -m flake8 src tests && python -m pytest -q"
+	docker run --rm -v "$(CURDIR):/workspace" -w /workspace python:3.14-slim sh -c "pip install -e '.[dev]' && python -m black --check src tests && python -m isort --check-only src tests && python -m flake8 src tests && python -m pytest -q"
